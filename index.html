@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>WebGIS cơ bản với Leaflet</title>
+  <title>WebGIS cơ bản với Leaflet, thêm lớp nền</title>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -61,7 +61,8 @@
     "🗺️ Google Satellite": googleSatellite,
     "⛰️ Google Terrain": googleTerrain
   };
-
+  L.control.layers(baseMaps).addTo(map);
+  
   // Thêm 1 marker (ví dụ tại Hà Nội)
   var marker = L.marker([20.989716969145746, 105.79573486594445]).addTo(map);
   marker.bindPopup("Trường Đại học Hà Nội").openPopup();
